@@ -170,8 +170,8 @@ Les dates vont de 2 à 40 jours après l'import, à l'heure de Tunis.
 dans Explorer. Au 25 décembre 2026, les 15 événements de `sahra-events-8g0t` sont à venir,
 du 27 décembre au 21 janvier.
 
-Deux comptes de démonstration existent, un client et un organisateur ; leurs identifiants
-sont dans `config/comptes-demo.json` (ignoré par git, à ne pas publier).
+Un compte client de démonstration existe ; ses identifiants sont dans
+`config/comptes-demo.json` (ignoré par git, à ne pas publier).
 
 Pour ajouter d'autres événements, utiliser le formulaire de l'espace organisateur. À la
 main dans la console Firestore, respecter ces types (elle propose `string` par défaut) :
