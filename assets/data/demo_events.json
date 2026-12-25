@@ -1,0 +1,570 @@
+[
+ {
+  "id": "hommage-fairuz",
+  "category": "concert",
+  "city": "Sousse",
+  "venue": "Théâtre de plein air de Sidi Dhaher",
+  "latitude": 35.834,
+  "longitude": 10.633,
+  "dayOffset": 2,
+  "time": "21:00",
+  "artist": "Fairuz",
+  "featured": true,
+  "imageUrl": "https://images.unsplash.com/photo-1516450360452-9312f5e86fc7?w=1200&q=80&auto=format&fit=crop",
+  "organizer": "Sahra Live",
+  "tags": [
+   "tarab",
+   "plein air"
+  ],
+  "tickets": {
+   "standard": {
+    "price": 40,
+    "capacity": 800,
+    "sold": 512
+   },
+   "vip": {
+    "price": 85,
+    "capacity": 120,
+    "sold": 97
+   }
+  },
+  "title": {
+   "fr": "Hommage à Fairuz",
+   "en": "A tribute to Fairuz",
+   "ar": "تحية إلى فيروز"
+  },
+  "description": {
+   "fr": "Un orchestre de vingt musiciens et trois voix reprennent les grandes chansons de Fairuz, de « Nassam Alayna El Hawa » à « Li Beirut ». Une soirée en plein air face à la mer, pour chanter ensemble les classiques qui ont bercé des générations.",
+   "en": "A twenty-piece orchestra and three singers perform Fairuz's greatest songs, from \"Nassam Alayna El Hawa\" to \"Li Beirut\". An open-air evening facing the sea, to sing along to the classics that shaped generations.",
+   "ar": "أوركسترا من عشرين عازفًا وثلاثة أصوات تعيد أجمل أغاني فيروز، من «نسم علينا الهوى» إلى «لبيروت». سهرة في الهواء الطلق قبالة البحر لنغنّي معًا روائع رافقت أجيالًا."
+  }
+ },
+ {
+  "id": "standup-sfax",
+  "category": "comedy",
+  "city": "Sfax",
+  "venue": "Théâtre municipal de Sfax",
+  "latitude": 34.7406,
+  "longitude": 10.7603,
+  "dayOffset": 3,
+  "time": "21:00",
+  "imageUrl": "https://images.unsplash.com/photo-1527224857830-43a7acc85260?w=1200&q=80&auto=format&fit=crop",
+  "organizer": "Collectif Rire Sfax",
+  "tags": [
+   "stand-up",
+   "derja"
+  ],
+  "tickets": {
+   "standard": {
+    "price": 25,
+    "capacity": 400,
+    "sold": 180
+   },
+   "vip": {
+    "price": 45,
+    "capacity": 40,
+    "sold": 12
+   }
+  },
+  "title": {
+   "fr": "Stand-up : rire en derja",
+   "en": "Stand-up: laughing in Derja",
+   "ar": "ستاند أب: ضحك بالدارجة"
+  },
+  "description": {
+   "fr": "Cinq humoristes de la nouvelle scène tunisienne racontent le quotidien : les taxis collectifs, les mariages qui durent trois jours et les réunions de famille. Spectacle en dialecte tunisien, déconseillé aux moins de 12 ans.",
+   "en": "Five comedians from Tunisia's new scene take on everyday life: shared taxis, three-day weddings and family gatherings. Performed in Tunisian Arabic, not suitable for under-12s.",
+   "ar": "خمسة كوميديين من الجيل الجديد يروون تفاصيل الحياة اليومية: اللواج، والأعراس التي تدوم ثلاثة أيام، ولمّة العائلة. العرض بالدارجة التونسية ولا يُنصح به لمن هم دون 12 سنة."
+  }
+ },
+ {
+  "id": "hommage-oum-kalthoum",
+  "category": "concert",
+  "city": "Tunis",
+  "venue": "Théâtre municipal de Tunis",
+  "latitude": 36.7998,
+  "longitude": 10.1806,
+  "dayOffset": 4,
+  "time": "21:00",
+  "artist": "Oum Kalthoum",
+  "featured": true,
+  "imageUrl": "https://images.unsplash.com/photo-1507676184212-d03ab07a01bf?w=1200&q=80&auto=format&fit=crop",
+  "organizer": "Sahra Live",
+  "tags": [
+   "tarab",
+   "orchestre"
+  ],
+  "tickets": {
+   "standard": {
+    "price": 45,
+    "capacity": 600,
+    "sold": 430
+   },
+   "vip": {
+    "price": 90,
+    "capacity": 80,
+    "sold": 61
+   }
+  },
+  "title": {
+   "fr": "Hommage à Oum Kalthoum",
+   "en": "A tribute to Oum Kalthoum",
+   "ar": "تحية إلى أم كلثوم"
+  },
+  "description": {
+   "fr": "L'Ensemble de musique arabe de Tunis interprète « Enta Omri », « Alf Leila w Leila » et « El Atlal » dans la salle historique du Théâtre municipal. Deux parties de cinquante minutes avec entracte.",
+   "en": "The Tunis Arabic Music Ensemble performs \"Enta Omri\", \"Alf Leila w Leila\" and \"El Atlal\" in the historic hall of the Municipal Theatre. Two fifty-minute sets with an interval.",
+   "ar": "تؤدي فرقة الموسيقى العربية بتونس «إنت عمري» و«ألف ليلة وليلة» و«الأطلال» في القاعة التاريخية للمسرح البلدي. جزآن مدة كل منهما خمسون دقيقة مع استراحة."
+  }
+ },
+ {
+  "id": "derby-capitale",
+  "category": "sport",
+  "city": "Radès",
+  "venue": "Stade Hammadi-Agrebi",
+  "latitude": 36.747,
+  "longitude": 10.273,
+  "dayOffset": 6,
+  "time": "18:00",
+  "featured": true,
+  "imageUrl": "https://images.unsplash.com/photo-1522778119026-d647f0596c20?w=1200&q=80&auto=format&fit=crop",
+  "organizer": "Sahra Sport",
+  "tags": [
+   "football",
+   "derby"
+  ],
+  "tickets": {
+   "standard": {
+    "price": 15,
+    "capacity": 2000,
+    "sold": 1640
+   },
+   "vip": {
+    "price": 60,
+    "capacity": 200,
+    "sold": 200
+   }
+  },
+  "title": {
+   "fr": "Derby de la capitale",
+   "en": "The capital derby",
+   "ar": "دربي العاصمة"
+  },
+  "description": {
+   "fr": "Le choc le plus attendu de la saison, dans une ambiance de tifos et de chants. Ouverture des portes deux heures avant le coup d'envoi ; billet nominatif, pièce d'identité demandée à l'entrée.",
+   "en": "The most anticipated clash of the season, with tifos and chants all around. Gates open two hours before kick-off; tickets are personal and ID is checked at the entrance.",
+   "ar": "القمة الأكثر انتظارًا هذا الموسم وسط الدخلات والأهازيج. تُفتح الأبواب قبل ساعتين من ضربة البداية؛ التذكرة اسمية وتُطلب بطاقة الهوية عند الدخول."
+  }
+ },
+ {
+  "id": "malade-imaginaire",
+  "category": "theatre",
+  "city": "Tunis",
+  "venue": "Théâtre de l'Opéra, Cité de la Culture",
+  "latitude": 36.8133,
+  "longitude": 10.1786,
+  "dayOffset": 7,
+  "time": "20:00",
+  "featured": true,
+  "imageUrl": "https://images.unsplash.com/photo-1503095396549-807759245b35?w=1200&q=80&auto=format&fit=crop",
+  "organizer": "Compagnie du Phénix",
+  "tags": [
+   "Molière",
+   "classique"
+  ],
+  "tickets": {
+   "standard": {
+    "price": 30,
+    "capacity": 500,
+    "sold": 214
+   },
+   "vip": {
+    "price": 55,
+    "capacity": 60,
+    "sold": 20
+   }
+  },
+  "title": {
+   "fr": "Le Malade imaginaire",
+   "en": "The Imaginary Invalid",
+   "ar": "مريض الوهم"
+  },
+  "description": {
+   "fr": "La comédie de Molière revisitée dans une médina d'aujourd'hui : Argan, persuadé d'être malade, veut marier sa fille à un médecin. Mise en scène vive, musique live et décors inspirés des maisons de la médina.",
+   "en": "Molière's comedy reimagined in a present-day medina: Argan, convinced he is ill, wants his daughter to marry a doctor. Lively staging, live music and sets inspired by medina houses.",
+   "ar": "كوميديا موليير في مدينة عتيقة معاصرة: أرغان المقتنع بأنه مريض يريد تزويج ابنته من طبيب. إخراج حيوي وموسيقى حية وديكور مستوحى من بيوت المدينة."
+  }
+ },
+ {
+  "id": "nuits-jazz-tabarka",
+  "category": "festival",
+  "city": "Tabarka",
+  "venue": "Basilique de Tabarka",
+  "latitude": 36.9544,
+  "longitude": 8.758,
+  "dayOffset": 9,
+  "time": "20:30",
+  "artist": "Miles Davis",
+  "featured": true,
+  "imageUrl": "https://images.unsplash.com/photo-1511192336575-5a79af67a629?w=1200&q=80&auto=format&fit=crop",
+  "organizer": "Sahra Live",
+  "tags": [
+   "jazz",
+   "plein air"
+  ],
+  "tickets": {
+   "standard": {
+    "price": 35,
+    "capacity": 700,
+    "sold": 356
+   },
+   "vip": {
+    "price": 70,
+    "capacity": 90,
+    "sold": 44
+   }
+  },
+  "title": {
+   "fr": "Nuits du jazz de Tabarka",
+   "en": "Tabarka Jazz Nights",
+   "ar": "ليالي الجاز بطبرقة"
+  },
+  "description": {
+   "fr": "Trois formations se succèdent dans la cour de la basilique, avec en clôture un hommage à « Kind of Blue » de Miles Davis. Apportez une veste : les soirées sont fraîches face à la mer.",
+   "en": "Three bands take turns in the basilica courtyard, closing with a tribute to Miles Davis's \"Kind of Blue\". Bring a jacket: evenings by the sea get chilly.",
+   "ar": "ثلاث فرق تتعاقب في ساحة البازيليك، ويُختتم الحفل بتحية إلى ألبوم «Kind of Blue» لمايلز ديفيس. أحضر سترة، فالأمسيات قبالة البحر باردة."
+  }
+ },
+ {
+  "id": "open-mic-sidi-bou",
+  "category": "comedy",
+  "city": "Sidi Bou Saïd",
+  "venue": "Terrasse des artistes",
+  "latitude": 36.8687,
+  "longitude": 10.3416,
+  "dayOffset": 10,
+  "time": "20:00",
+  "imageUrl": "https://images.unsplash.com/photo-1514320291840-2e0a9bf2a9ae?w=1200&q=80&auto=format&fit=crop",
+  "organizer": "Collectif Sidi Bou",
+  "tags": [
+   "open mic",
+   "jeunes talents"
+  ],
+  "tickets": {
+   "standard": {
+    "price": 15,
+    "capacity": 120,
+    "sold": 63
+   }
+  },
+  "title": {
+   "fr": "Open mic à Sidi Bou Saïd",
+   "en": "Open mic in Sidi Bou Said",
+   "ar": "ميكروفون مفتوح في سيدي بوسعيد"
+  },
+  "description": {
+   "fr": "Dix minutes chacun pour les humoristes et musiciens qui se lancent. Inscriptions sur place à 19 h 30 ; une boisson offerte avec le billet.",
+   "en": "Ten minutes each for comedians and musicians trying their first set. Sign-ups on site at 7:30 pm; one drink included with your ticket.",
+   "ar": "عشر دقائق لكل كوميدي أو موسيقي يخوض تجربته الأولى. التسجيل في المكان على الساعة 19:30، ومشروب مجاني مع التذكرة."
+  }
+ },
+ {
+  "id": "carthage-electro",
+  "category": "festival",
+  "city": "Carthage",
+  "venue": "Théâtre romain de Carthage",
+  "latitude": 36.8569,
+  "longitude": 10.3236,
+  "dayOffset": 12,
+  "time": "19:00",
+  "artist": "Daft Punk",
+  "featured": true,
+  "imageUrl": "https://images.unsplash.com/photo-1506157786151-b8491531f063?w=1200&q=80&auto=format&fit=crop",
+  "organizer": "Sahra Live",
+  "tags": [
+   "électro",
+   "plein air"
+  ],
+  "tickets": {
+   "standard": {
+    "price": 60,
+    "capacity": 3000,
+    "sold": 1210
+   },
+   "vip": {
+    "price": 120,
+    "capacity": 250,
+    "sold": 88
+   }
+  },
+  "title": {
+   "fr": "Carthage Electro Sunset",
+   "en": "Carthage Electro Sunset",
+   "ar": "غروب قرطاج الإلكتروني"
+  },
+  "description": {
+   "fr": "Du coucher du soleil à minuit, quatre DJ se relaient sur les gradins antiques, avec un set final en hommage à Daft Punk. Navettes gratuites depuis la gare TGM de Carthage-Hannibal.",
+   "en": "From sunset to midnight, four DJs take over the ancient tiers, ending with a Daft Punk tribute set. Free shuttles from Carthage-Hannibal TGM station.",
+   "ar": "من الغروب حتى منتصف الليل، يتداول أربعة منسقين على المدرج الأثري، ويُختتم الحفل بعرض تكريمي لـ Daft Punk. حافلات مجانية من محطة قرطاج حنبعل."
+  }
+ },
+ {
+  "id": "journee-ia-startups",
+  "category": "conference",
+  "city": "Tunis",
+  "venue": "Cité des sciences à Tunis",
+  "latitude": 36.835,
+  "longitude": 10.18,
+  "dayOffset": 13,
+  "time": "09:30",
+  "imageUrl": "https://images.unsplash.com/photo-1505373877841-8d25f7d46678?w=1200&q=80&auto=format&fit=crop",
+  "organizer": "Club des débats",
+  "tags": [
+   "IA",
+   "startups",
+   "tech"
+  ],
+  "tickets": {
+   "standard": {
+    "price": 20,
+    "capacity": 350,
+    "sold": 290
+   },
+   "vip": {
+    "price": 50,
+    "capacity": 40,
+    "sold": 31
+   }
+  },
+  "title": {
+   "fr": "Journée IA & startups",
+   "en": "AI & startups day",
+   "ar": "يوم الذكاء الاصطناعي والشركات الناشئة"
+  },
+  "description": {
+   "fr": "Conférences, retours d'expérience et ateliers pratiques sur l'IA générative pour les jeunes entreprises tunisiennes. Le billet VIP donne accès au déjeuner de networking avec les intervenants.",
+   "en": "Talks, case studies and hands-on workshops on generative AI for young Tunisian companies. The VIP ticket includes the networking lunch with the speakers.",
+   "ar": "محاضرات وتجارب وورشات تطبيقية حول الذكاء الاصطناعي التوليدي للشركات التونسية الناشئة. تذكرة VIP تتيح حضور غداء التعارف مع المتدخلين."
+  }
+ },
+ {
+  "id": "antigone-hammamet",
+  "category": "theatre",
+  "city": "Hammamet",
+  "venue": "Théâtre de plein air de Hammamet",
+  "latitude": 36.3916,
+  "longitude": 10.5866,
+  "dayOffset": 18,
+  "time": "21:30",
+  "imageUrl": "https://images.unsplash.com/photo-1585699324551-f6c309eedeca?w=1200&q=80&auto=format&fit=crop",
+  "organizer": "Compagnie du Phénix",
+  "tags": [
+   "tragédie",
+   "plein air"
+  ],
+  "tickets": {
+   "standard": {
+    "price": 35,
+    "capacity": 900,
+    "sold": 205
+   }
+  },
+  "title": {
+   "fr": "Antigone sous les étoiles",
+   "en": "Antigone under the stars",
+   "ar": "أنتيغون تحت النجوم"
+  },
+  "description": {
+   "fr": "La tragédie de Sophocle, jouée en arabe et surtitrée en français, dans l'amphithéâtre face aux jardins. Une heure quarante sans entracte.",
+   "en": "Sophocles's tragedy, performed in Arabic with French surtitles, in the amphitheatre facing the gardens. One hour forty minutes without an interval.",
+   "ar": "مأساة سوفوكليس تُؤدّى بالعربية مع ترجمة فرنسية في المدرج المطل على الحدائق. ساعة وأربعون دقيقة دون استراحة."
+  }
+ },
+ {
+  "id": "symphonies-el-jem",
+  "category": "concert",
+  "city": "El Jem",
+  "venue": "Amphithéâtre d'El Jem",
+  "latitude": 35.2964,
+  "longitude": 10.7069,
+  "dayOffset": 21,
+  "time": "21:30",
+  "artist": "Wolfgang Amadeus Mozart",
+  "imageUrl": "https://images.unsplash.com/photo-1465847899084-d164df4dedc6?w=1200&q=80&auto=format&fit=crop",
+  "organizer": "Sahra Live",
+  "tags": [
+   "classique",
+   "orchestre"
+  ],
+  "tickets": {
+   "standard": {
+    "price": 50,
+    "capacity": 1500,
+    "sold": 620
+   },
+   "vip": {
+    "price": 110,
+    "capacity": 150,
+    "sold": 73
+   }
+  },
+  "title": {
+   "fr": "Symphonies sous les étoiles d'El Jem",
+   "en": "Symphonies under El Jem's stars",
+   "ar": "سمفونيات تحت نجوم الجم"
+  },
+  "description": {
+   "fr": "Un orchestre symphonique joue Mozart dans l'un des plus grands amphithéâtres romains du monde. Au programme : la Symphonie n° 40 et la Petite musique de nuit.",
+   "en": "A symphony orchestra plays Mozart in one of the largest Roman amphitheatres in the world. On the programme: Symphony No. 40 and Eine kleine Nachtmusik.",
+   "ar": "أوركسترا سمفونية تعزف موزارت في أحد أكبر المدرجات الرومانية في العالم. في البرنامج: السمفونية رقم 40 و«موسيقى ليلية صغيرة»."
+  }
+ },
+ {
+  "id": "carthage-3000-ans",
+  "category": "conference",
+  "city": "Tunis",
+  "venue": "Musée national du Bardo",
+  "latitude": 36.8094,
+  "longitude": 10.1342,
+  "dayOffset": 24,
+  "time": "18:00",
+  "imageUrl": "https://images.unsplash.com/photo-1540575467063-178a50c2df87?w=1200&q=80&auto=format&fit=crop",
+  "organizer": "Club des débats",
+  "tags": [
+   "histoire",
+   "patrimoine"
+  ],
+  "tickets": {
+   "standard": {
+    "price": 10,
+    "capacity": 250,
+    "sold": 96
+   }
+  },
+  "title": {
+   "fr": "Carthage, 3 000 ans d'histoire",
+   "en": "Carthage, 3,000 years of history",
+   "ar": "قرطاج، 3000 سنة من التاريخ"
+  },
+  "description": {
+   "fr": "Une archéologue raconte Carthage, de la fondation légendaire par Élyssa aux mosaïques romaines du Bardo. Conférence suivie d'une visite guidée des salles des mosaïques.",
+   "en": "An archaeologist tells the story of Carthage, from its legendary founding by Elissa to the Roman mosaics of the Bardo. The talk is followed by a guided tour of the mosaic halls.",
+   "ar": "عالمة آثار تروي تاريخ قرطاج من تأسيسها الأسطوري على يد عليسة إلى الفسيفساء الرومانية بباردو. تليها زيارة مصحوبة بدليل إلى قاعات الفسيفساء."
+  }
+ },
+ {
+  "id": "classico-sahel",
+  "category": "sport",
+  "city": "Sousse",
+  "venue": "Stade olympique de Sousse",
+  "latitude": 35.8256,
+  "longitude": 10.6084,
+  "dayOffset": 27,
+  "time": "16:00",
+  "imageUrl": "https://images.unsplash.com/photo-1574629810360-7efbbe195018?w=1200&q=80&auto=format&fit=crop",
+  "organizer": "Sahra Sport",
+  "tags": [
+   "football"
+  ],
+  "tickets": {
+   "standard": {
+    "price": 12,
+    "capacity": 1500,
+    "sold": 340
+   },
+   "vip": {
+    "price": 45,
+    "capacity": 120,
+    "sold": 15
+   }
+  },
+  "title": {
+   "fr": "Classico du Sahel",
+   "en": "The Sahel classico",
+   "ar": "كلاسيكو الساحل"
+  },
+  "description": {
+   "fr": "Rivalité historique entre deux clubs du Sahel, pour un match décisif dans la course au titre. Tribune familiale disponible en catégorie standard.",
+   "en": "A historic rivalry between two Sahel clubs, in a decisive match in the title race. A family stand is available in the standard category.",
+   "ar": "تنافس تاريخي بين ناديين من الساحل في مباراة حاسمة في سباق اللقب. مدرج عائلي متاح في الفئة العادية."
+  }
+ },
+ {
+  "id": "festival-dunes-douz",
+  "category": "festival",
+  "city": "Douz",
+  "venue": "Place Hanich",
+  "latitude": 33.457,
+  "longitude": 9.0207,
+  "dayOffset": 34,
+  "time": "17:00",
+  "imageUrl": "https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?w=1200&q=80&auto=format&fit=crop",
+  "organizer": "Sahra Live",
+  "tags": [
+   "désert",
+   "traditions"
+  ],
+  "tickets": {
+   "standard": {
+    "price": 25,
+    "capacity": 2500,
+    "sold": 410
+   },
+   "vip": {
+    "price": 50,
+    "capacity": 200,
+    "sold": 22
+   }
+  },
+  "title": {
+   "fr": "Festival des dunes de Douz",
+   "en": "Douz Dunes Festival",
+   "ar": "مهرجان كثبان دوز"
+  },
+  "description": {
+   "fr": "Courses de chevaux et de méharis, poésie bédouine et concerts au coucher du soleil aux portes du Sahara. Le billet VIP comprend le dîner sous la tente.",
+   "en": "Horse and camel races, Bedouin poetry and sunset concerts at the gates of the Sahara. The VIP ticket includes dinner under the tent.",
+   "ar": "سباقات الخيول والمهاري، والشعر البدوي، وحفلات عند الغروب على أبواب الصحراء. تذكرة VIP تشمل العشاء تحت الخيمة."
+  }
+ },
+ {
+  "id": "djerba-sunset-sessions",
+  "category": "concert",
+  "city": "Djerba",
+  "venue": "Plage de Sidi Mahrez",
+  "latitude": 33.838,
+  "longitude": 10.967,
+  "dayOffset": 40,
+  "time": "18:30",
+  "artist": "Bob Marley",
+  "featured": true,
+  "imageUrl": "https://images.unsplash.com/photo-1429962714451-bb934ecdc4ec?w=1200&q=80&auto=format&fit=crop",
+  "organizer": "Sahra Live",
+  "tags": [
+   "reggae",
+   "plage"
+  ],
+  "tickets": {
+   "standard": {
+    "price": 40,
+    "capacity": 1200,
+    "sold": 150
+   },
+   "vip": {
+    "price": 80,
+    "capacity": 100,
+    "sold": 9
+   }
+  },
+  "title": {
+   "fr": "Djerba Sunset Sessions",
+   "en": "Djerba Sunset Sessions",
+   "ar": "جلسات غروب جربة"
+  },
+  "description": {
+   "fr": "Concert reggae les pieds dans le sable, en hommage à Bob Marley, avec des groupes de Djerba et de Tunis. Restauration sur place et navettes depuis Houmt Souk.",
+   "en": "A barefoot-in-the-sand reggae concert paying tribute to Bob Marley, with bands from Djerba and Tunis. Food on site and shuttles from Houmt Souk.",
+   "ar": "حفل ريغي على الرمال تكريمًا لبوب مارلي بمشاركة فرق من جربة وتونس. أكل في المكان وحافلات من حومة السوق."
+  }
+ }
+]

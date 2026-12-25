@@ -1,0 +1,93 @@
+rules_version = '2';
+
+// Règles de sécurité Cloud Firestore de Sahra.
+// - Le catalogue est public, modifiable par les organisateurs (role == "admin").
+// - Réservations et transactions ne sont écrites QUE par les Cloud Functions
+//   (Admin SDK) après vérification du paiement : le client ne peut ni créer
+//   un billet ni modifier un montant.
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    function signedIn() {
+      return request.auth != null;
+    }
+
+    function isSelf(uid) {
+      return signedIn() && request.auth.uid == uid;
+    }
+
+    function isAdmin() {
+      let path = /databases/$(database)/documents/users/$(request.auth.uid);
+      return signedIn() && exists(path) && get(path).data.role == 'admin';
+    }
+
+    function validEvent(event) {
+      return event.title is map
+        && event.title.fr is string && event.title.fr.size() > 0
+        && event.category in ['concert', 'festival', 'theatre', 'sport', 'conference', 'comedy']
+        && event.startDate is timestamp
+        && event.tickets is map
+        && event.tickets.standard is map;
+    }
+
+    // Jetons FCM des appareils de l'utilisateur : une liste de 10 au plus
+    // (l'application remplace les plus anciens quand elle est pleine).
+    function validFcmTokens(profile) {
+      return !('fcmTokens' in profile)
+        || (profile.fcmTokens is list && profile.fcmTokens.size() <= 10);
+    }
+
+    match /users/{uid} {
+      allow read: if isSelf(uid) || isAdmin();
+      // Le rôle est toujours « user » à la création ; il ne peut être changé
+      // que depuis la console Firebase.
+      allow create: if isSelf(uid)
+        && request.resource.data.role == 'user'
+        && request.resource.data.keys().hasOnly([
+          'displayName', 'email', 'phone', 'city', 'photoUrl', 'role',
+          'locale', 'fcmTokens', 'createdAt'
+        ])
+        && validFcmTokens(request.resource.data);
+      // fcmTokens n'est contrôlé que s'il change : un ancien profil reste
+      // modifiable (langue, nom…).
+      allow update: if isSelf(uid)
+        && request.resource.data.diff(resource.data).affectedKeys().hasOnly([
+          'displayName', 'phone', 'city', 'photoUrl', 'locale', 'fcmTokens',
+          'lastLoginAt'
+        ])
+        && (!request.resource.data.diff(resource.data).affectedKeys().hasAny(['fcmTokens'])
+          || validFcmTokens(request.resource.data));
+      allow delete: if false;
+
+      match /notifications/{notificationId} {
+        allow read, delete: if isSelf(uid);
+        allow update: if isSelf(uid)
+          && request.resource.data.diff(resource.data).affectedKeys().hasOnly(['read']);
+        allow create: if false;
+      }
+    }
+
+    match /events/{eventId} {
+      allow read: if true;
+      allow create, update: if isAdmin() && validEvent(request.resource.data);
+      allow delete: if isAdmin();
+    }
+
+    match /bookings/{bookingId} {
+      allow read: if signedIn()
+        && (resource.data.userId == request.auth.uid || isAdmin());
+      allow write: if false;
+    }
+
+    match /transactions/{transactionId} {
+      allow read: if signedIn()
+        && (resource.data.userId == request.auth.uid || isAdmin());
+      allow write: if false;
+    }
+
+    // Limites de fréquence (notification de test) : Cloud Functions seulement.
+    match /rateLimits/{uid} {
+      allow read, write: if false;
+    }
+  }
+}

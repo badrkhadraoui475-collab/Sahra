@@ -1,0 +1,54 @@
+{
+  "project_info": {
+    "project_number": "516236060030",
+    "project_id": "sahra-events-8g0t",
+    "storage_bucket": "sahra-events-8g0t.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:516236060030:android:eb6423670ec7a0772f7f2f",
+        "android_client_info": {
+          "package_name": "tn.sahra"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "516236060030-os0ka5ep0s5v4d36l42totee0ksejkuj.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "tn.sahra",
+            "certificate_hash": "b5769fbd37f36b2beaa44d24da921d6db3cf828e"
+          }
+        },
+        {
+          "client_id": "516236060030-igg6191hpngn9663m6uc45eaf5cbnc21.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBcYOXrRgTDfVprqaGMkkZoHXjbgoYXbX8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "516236060030-igg6191hpngn9663m6uc45eaf5cbnc21.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "516236060030-64h0md8ejls3in1h2k55ko824ivrn50l.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "tn.sahra"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
